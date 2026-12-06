@@ -346,7 +346,7 @@ Confidence Checking
 Priority Detection
 ```
 
-It can be executed directly from the command line.
+IT IS ALSO CAN BE EXECUTED DIRECTLY FROM THE COMMMAND LINE ITSELF. 
 
 ---
 
