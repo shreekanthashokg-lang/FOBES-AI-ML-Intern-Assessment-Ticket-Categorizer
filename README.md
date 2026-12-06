@@ -204,7 +204,7 @@ Category: HR
 
 ## 4. 📩 GENERAL
 
-The **General** category is used for tickets that do not clearly belong to Billing, Technical, or HR.
+The **General** CATEGORY IS USED FOR TICKETS THAT DO NOT CLEARLY BELONG TO BILLING, TECHNICAL, OR HR.
 
 Examples include:
 
