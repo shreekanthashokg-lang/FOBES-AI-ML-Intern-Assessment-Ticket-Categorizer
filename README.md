@@ -451,7 +451,7 @@ This gives the model a more consistent textual representation.
 
 # 2️⃣ TF-IDF FEATURE EXTRACTION
 
-Machine-learning algorithms cannot directly process sentences.
+M L ALGORITHMS cannot directly process sentences.
 
 Therefore, the cleaned ticket text is transformed into numerical features using:
 
