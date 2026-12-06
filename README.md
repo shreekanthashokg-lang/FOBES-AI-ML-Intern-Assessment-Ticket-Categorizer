@@ -74,8 +74,7 @@ while:
 ```text
 "THE APPLICATION IS SHOWING ERROR 500 AND USERS CANNOT LOG in."
 ```
-
-should be routed to:
+COMPLETE ROUTE STRUCTURE :
 
 ```text
 TECHNICAL
