@@ -189,13 +189,13 @@ EXAMPLES INCLUDES :
 * Employee information
 * Internal HR requests
 
-Example:
+EXAMPLE:
 
 ```text
 "I NEED HELP UPDATING MY EMPLOYEE INFORMATION."
 ```
 
-Expected result:
+EXPECTED RESULTS :
 
 ```text
 Category: HR
