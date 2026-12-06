@@ -250,8 +250,7 @@ The balanced distribution helps prevent one category from dominating the trainin
 
 # 🧪 DATASET CREATION
 
-The 80 tickets were manually written to represent realistic support requests.
-
+The 80 TICKETS WERE MANUALLY WRITTEN TO REPRESENT REALISTIC SUPPORT REQUESTS. 
 The examples were designed to contain category-specific vocabulary and common customer-support phrasing.
 
 Examples of relevant terminology include:
