@@ -244,7 +244,7 @@ Each category contains exactly 20 tickets.
 | GENERAL   |      20 |
 | **TOTAL** |  **80** |
 
-The balanced distribution helps prevent one category from dominating the training process.
+THIS BALANCED DISTRIBUTION HELPS PREVENT ONE CATEGORY FROM DOMINATING THE TRAINING PROCESS. 
 
 ---
 
